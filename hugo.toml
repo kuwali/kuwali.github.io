@@ -1,0 +1,230 @@
+# Website settings
+baseURL = "https://kuwali.github.io/"
+title = "kowan's note"
+theme = "LoveIt"
+defaultContentLanguage = "en"
+languageCode = "en"
+languageName = "English"
+hasCJKLanguage = true
+
+# SEO
+enableRobotsXT = true
+enableGitInfo = true
+enableEmoji = true
+
+# Build settings
+ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
+paginate = 10
+
+# Author config
+[params.author]
+  name = "Kustiawanto Halim"
+  email = "kustiawanto.halim@gmail.com"
+
+# Header config
+[params.header]
+  desktopMode = "fixed"
+  mobileMode = "auto"
+
+[params.header.title]
+  name = "kowan's note"
+  logo = ""
+  typeit = false
+
+# Footer config
+[params.footer]
+  enable = true
+  hugo = false
+  copyright = true
+  author = true
+  since = 2017
+  icon = "fa-solid fa-cog"
+  license = '<a rel="license external nofollow noopener noreffer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a>'
+
+# Section config
+[params.section]
+  paginate = 20
+  rss = 10
+
+# List config
+[params.list]
+  paginate = 20
+  rss = 10
+
+# Home page
+[params.home]
+  rss = 10
+
+[params.home.profile]
+  enable = true
+  title = "Kustiawanto Halim"
+  subtitle = "Senior Mobile Engineer"
+  typeit = true
+  social = true
+  avatarURL = "/images/avatar.png"
+
+[params.home.posts]
+  enable = true
+  paginate = 6
+
+# Social links
+[params.social]
+  GitHub = "https://github.com/kuwali"
+  Linkedin = "https://linkedin.com/in/kuwali"
+  X = "https://twitter.com/kuwali_bakwan"
+  Instagram = "https://instagram.com/kuwali_bakwan"
+  Email = "kustiawanto.halim@gmail.com"
+
+# Page config
+[params.page]
+  linkToMarkdown = true
+  rssFullText = false
+
+[params.page.toc]
+  enable = true
+  keepStatic = false
+  auto = true
+
+[params.page.code]
+  copy = true
+  maxShownLines = 50
+
+[params.page.share]
+  enable = true
+  X = true
+  Linkedin = true
+  Pocket = false
+  Telegram = true
+
+[params.page.comment]
+  enable = false
+
+# Analytics - Firebase
+[params.analytics.firebase]
+  id = "G-85FWQNZY3K"
+  apiKey = "AIzaSyDrzPqRTafit4ybgEMWsFBCrWf-ZD6Zqy4"
+  authDomain = "kuwali-github-io.firebaseapp.com"
+  projectId = "kuwali-github-io"
+  storageBucket = "kuwali-github-io.firebasestorage.app"
+  messagingSenderId = "92209591996"
+  appId = "1:92209591996:web:c022d4f27737a93ea542b9"
+  measurementId = "G-85FWQNZY3K"
+
+# Search
+[params.search]
+  enable = true
+  type = "fuse"
+  placeholder = ""
+  maxResultLength = 10
+  snippetLength = 30
+  highlightTag = "em"
+
+[params.search.fuse]
+  isCaseSensitive = false
+  minMatchCharLength = 2
+  findAllMatches = false
+  location = 0
+  threshold = 0.3
+  distance = 100
+  ignoreLocation = false
+
+# CDN
+[params.cdn]
+  data = "jsdelivr.yml"
+
+# Compatibility
+[params.compatibility]
+  polyfill = false
+  objectFit = true
+
+# Markdown
+[markup]
+  [markup.highlight]
+    anchorLineNos = false
+    codeFences = true
+    guessSyntax = false
+    lineNos = false
+    lineNumbersInTable = true
+    noClasses = false
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      definitionList = true
+      footnote = true
+      linkify = true
+      strikethrough = true
+      table = true
+      taskList = true
+      typographer = true
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 6
+
+# Sitemap
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.5
+
+# Permalinks
+[permalinks]
+  posts = ":contentbasename"
+
+# Privacy
+[privacy]
+  [privacy.twitter]
+    useDNT = true
+  [privacy.youtube]
+    privacyEnhanced = true
+
+# Output formats
+[mediaTypes."text/plain"]
+  suffixes = ["md"]
+
+[outputFormats.MarkDown]
+  mediaType = "text/plain"
+  isPlainText = true
+  isHTML = false
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  page = ["HTML", "MarkDown"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+
+# Menu
+[[menu.main]]
+  weight = 1
+  identifier = "home"
+  name = "Home"
+  url = "/"
+  title = ""
+
+[[menu.main]]
+  weight = 2
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
+  title = ""
+
+[[menu.main]]
+  weight = 3
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  title = ""
+
+[[menu.main]]
+  weight = 4
+  identifier = "categories"
+  name = "Categories"
+  url = "/categories/"
+  title = ""
+
+[[menu.main]]
+  weight = 5
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  title = ""
